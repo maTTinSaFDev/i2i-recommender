@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.txt
+!pyproject.toml
+!README.md
+!main.py
+!src/
+!src/i2i_recommender/
+!src/i2i_recommender/*.py
+src/*.egg-info/
+**/__pycache__/
